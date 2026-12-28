@@ -112,6 +112,7 @@
 <h2> Recent Activity</h2>
 
 <!--RECENT_ACTIVITY:start-->
+1. ⭐ Starred [jeevapravin/pitch-a-project](https://github.com/jeevapravin/pitch-a-project)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!-- FOOTER -->
